@@ -141,7 +141,8 @@ try {
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Late Attendance Report | Nandha Institutions</title>
+    <title>Late Attendance Report | Nandha College of Technology</title>
+    <link rel="icon" type="image/png" href="assets/images/nct.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
@@ -272,10 +273,10 @@ try {
 <div class="page-header">
     <div class="container-fluid d-flex justify-content-between align-items-center">
         <div class="d-flex align-items-center">
-            <img src="assets/images/nec_logo.png" class="logo-img" alt="College Logo">
+            <img src="assets/images/nct.png" class="logo-img" alt="College Logo">
             <div>
                 <h3 class="mb-0 fw-bold">Late Attendance Report</h3>
-                <p class="mb-0 opacity-75">Nandha Educational Institution</p>
+                <p class="mb-0 opacity-75">Nandha College of Technology</p>
             </div>
         </div>
         <div class="d-flex gap-2 no-print">

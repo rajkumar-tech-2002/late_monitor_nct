@@ -9,7 +9,8 @@ if (isset($_SESSION['user_id'])) {
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Nandha Educational Institution | Late Attendance Monitor</title>
+    <title>Nandha College of Technology | Late Attendance Monitor</title>
+    <link rel="icon" type="image/png" href="assets/images/nct.png">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
@@ -188,8 +189,8 @@ if (isset($_SESSION['user_id'])) {
 
     <header class="top-header">
         <div class="header-brand">
-            <img src="assets/images/nec_logo.png" alt="NEC Logo">
-            <h3>NANDHA ENGINEERING COLLEGE <small class="d-none d-lg-inline">(Autonomous), Erode</small></h3>
+            <img src="assets/images/nct.png" alt="NCT Logo">
+            <h3>NANDHA COLLEGE OF TECHNOLOGY <small class="d-none d-lg-inline">, Erode</small></h3>
         </div>
         <div class="d-flex align-items-center gap-2">
             <div class="ms-2 d-flex align-items-center gap-3">
