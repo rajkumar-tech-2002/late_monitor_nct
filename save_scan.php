@@ -3,20 +3,10 @@ header('Content-Type: application/json; charset=utf-8');
 ini_set('display_errors', 1);
 error_reporting(E_ALL);
 
-// Database configuration
-$serverName = "10.11.16.250";
-$database = "SLM";
-$username = "feedback";
-$password = "DL480eG8";
-$port = 1433; // default port for SQL Server
+require_once 'db.php';
+$conn = $pdo;
 
 try {
-    // SQL Server connection using PDO
-    $dsn = "sqlsrv:Server=$serverName,$port;Database=$database;TrustServerCertificate=1";
-    $conn = new PDO($dsn, $username, $password, [
-        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
-    ]);
 
     // Validate input
     if (empty($_POST['reg_no'])) {
